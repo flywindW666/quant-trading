@@ -1,0 +1,13 @@
+symbols:
+  - SPY
+  - QQQ
+  - TLT
+  - GLD
+  - VNQ
+start: "2010-01-01"
+end: null
+price_col: "Adj Close"
+fee_rate: 0.001
+momentum_window: 63
+defensive_asset: CASH
+initial_cash: 100000

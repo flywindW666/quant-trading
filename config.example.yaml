@@ -1,0 +1,25 @@
+# Quant trading course example config
+symbols:
+  - SPY
+  - QQQ
+  - TLT
+  - GLD
+  - VNQ
+start: "2010-01-01"
+end: "2025-01-01"
+price_col: "Adj Close"
+fee_rate: 0.001
+risk_free_rate: 0.02
+rotation:
+  momentum_window: 63
+  rebalance: monthly
+  defensive_asset: CASH
+  top_n: 1
+risk:
+  target_vol: 0.12
+  max_weight: 1.0
+  vol_window: 20
+paper_trading:
+  initial_cash: 100000
+  account_log: final_strategy/logs/account_log.csv
+  trade_log: final_strategy/logs/trade_log.csv

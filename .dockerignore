@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+**/__pycache__
+**/*.pyc
+final_strategy/data
+final_strategy/logs
+final_strategy/reports/daily_report.md
+data

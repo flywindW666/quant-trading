@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+yfinance
+akshare
+scipy
+statsmodels
+jupyter
+pyyaml
+pytest
